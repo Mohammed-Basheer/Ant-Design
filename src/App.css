@@ -1,0 +1,186 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Price Comparison App Styles */
+.best-deal-row {
+  background: linear-gradient(90deg, rgba(82, 196, 26, 0.1) 0%, rgba(82, 196, 26, 0.05) 100%);
+  border-left: 4px solid #52c41a;
+}
+
+.best-deal-row td {
+  border-top: 2px solid #52c41a !important;
+}
+
+.price-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.price-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Platform specific colors */
+.platform-amazon {
+  border-left: 4px solid #ff9900;
+}
+
+.platform-flipkart {
+  border-left: 4px solid #2874f0;
+}
+
+.platform-myntra {
+  border-left: 4px solid #ff3f6c;
+}
+
+.platform-swiggy {
+  border-left: 4px solid #fc8019;
+}
+
+.platform-zomato {
+  border-left: 4px solid #e23744;
+}
+
+.platform-foodpanda {
+  border-left: 4px solid #e21b70;
+}
+
+.platform-rapido {
+  border-left: 4px solid #f0c814;
+}
+
+.platform-ola {
+  border-left: 4px solid #cde724;
+}
+
+.platform-uber {
+  border-left: 4px solid #000000;
+}
+
+/* Custom Ant Design overrides */
+.ant-layout-sider-trigger {
+  background: #002140;
+}
+
+.ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.ant-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px 0 rgba(0, 0, 0, 0.02);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ant-btn-primary {
+  border-radius: 6px;
+}
+
+.ant-input, .ant-select-selector, .ant-picker {
+  border-radius: 6px;
+}
+
+.ant-modal-content {
+  border-radius: 8px;
+}
+
+.ant-table-row:hover {
+  background-color: rgba(24, 144, 255, 0.04);
+}
+
+/* Price highlighting */
+.price-lowest {
+  color: #52c41a;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.price-medium {
+  color: #faad14;
+  font-weight: 600;
+}
+
+.price-highest {
+  color: #ff4d4f;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.ant-card {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.ant-table-tbody > tr {
+  animation: slideInFromLeft 0.4s ease-out;
+}
+
+/* Loading spinner customization */
+.ant-spin-dot {
+  color: #1890ff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ant-layout-content {
+    margin: 16px !important;
+    padding: 16px !important;
+  }
+  
+  .ant-col {
+    margin-bottom: 16px;
+  }
+  
+  .ant-table {
+    font-size: 12px;
+  }
+  
+  .best-deal-row {
+    border-left: 2px solid #52c41a;
+  }
+}
+
+@media (max-width: 576px) {
+  .ant-card .ant-card-body {
+    padding: 16px;
+  }
+  
+  .ant-table-thead > tr > th,
+  .ant-table-tbody > tr > td {
+    padding: 8px;
+  }
+}
